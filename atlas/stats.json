@@ -1,9 +1,16 @@
 {
   "words": 5111,
   "examples": 15944,
-  "chinese": 1103,
+  "chinese": 5111,
+  "chineseSenses": 7535,
+  "chineseExamples": 15944,
   "ipa": 4053,
-  "audioWords": 20,
+  "audioWords": 5111,
+  "audioSupplement": 208,
+  "audioFiles": 108,
+  "audioBytes": 102111612,
+  "etymologyWords": 3557,
+  "etymologyParagraphs": 3906,
   "levels": {
     "L1": 580,
     "L2": 716,
@@ -27,7 +34,44 @@
   },
   "senses": 7535,
   "collocations": 24554,
-  "source": "ThaiReader v39 + Wiktionary",
-  "retrieved": "2026-10-27",
-  "license": "CC BY-SA 4.0"
+  "source": "ThaiReader v39 + Wiktionary / Kaikki",
+  "retrieved": "2026-11-04",
+  "license": "CC BY-SA 4.0",
+  "voice": {
+    "version": "thai-female-wayu-v1-20261104",
+    "voice": "Wayu f_mid_clear",
+    "label": "内置泰语合成女声",
+    "kind": "预生成合成女声",
+    "engine": "Wayu Kokoro Thai v1 / FP32 / length-aware voice pack",
+    "sampleRate": 24000,
+    "bitrate": 64000,
+    "speed": 0.9,
+    "gapSeconds": 0.6,
+    "format": "MP3 / CBR / mono",
+    "humanRecording": false,
+    "modelLicense": "Apache-2.0",
+    "modelUrl": "https://huggingface.co/kunato/wayu-kokoro-thai-v1",
+    "modelRevision": "abf63dc118365bea784fa881bdd1dce4b2cc1fd4",
+    "voiceRosterUrl": "https://huggingface.co/kunato/wayu-kokoro-thai-v1/blob/abf63dc118365bea784fa881bdd1dce4b2cc1fd4/data/seeds/roster.json",
+    "voiceRosterDescription": "female, middle-aged, moderate pitch; neutral; designed synthetic voice",
+    "localServing": true,
+    "runtimeExternalTtsRequired": false,
+    "review": "离线生成；已做全库音素覆盖、波形完整性及分段验证，并用语音识别抽查。未经泰语母语者逐词审听，不是人工录音。",
+    "pronunciation": "4053 entries use their first published source-dictionary IPA; 920 use upstream rule-validated generated IPA entries; 138 use segmentation or rule fallback. This is automated pronunciation data, not individual native-speaker verification.",
+    "qualityControl": {
+      "method": "20-word concatenated comparison using faster-whisper-small, Thai language, general vocabulary prompt, identical control procedure",
+      "finalVoiceCharacterErrorRate": 0.30120481927710846,
+      "humanControlCharacterErrorRate": 0.1686746987951807,
+      "limitations": "Small automated transcription screen; not a pronunciation accuracy estimate, tone assessment, or native listening review."
+    },
+    "pronunciationSources": {
+      "sourceDictionaryIpa": 4053,
+      "upstreamGeneratedIpa": 920,
+      "segmentationOrRuleFallback": 138
+    },
+    "name": "Wayu f_mid_clear",
+    "sourceUrl": "https://huggingface.co/kunato/wayu-kokoro-thai-v1",
+    "license": "Wayu 模型 Apache 2.0",
+    "licenseUrl": "https://huggingface.co/kunato/wayu-kokoro-thai-v1"
+  }
 }

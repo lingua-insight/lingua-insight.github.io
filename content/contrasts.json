@@ -11,32 +11,38 @@
         {
           "th": "มา",
           "ipa": "maː",
-          "zh": "来"
+          "zh": "来",
+          "en": "come"
         },
         {
           "th": "ม้า",
           "ipa": "máː",
-          "zh": "马"
+          "zh": "马",
+          "en": "horse"
         },
         {
           "th": "หมา",
           "ipa": "mǎː",
-          "zh": "狗"
+          "zh": "狗",
+          "en": "dog"
         }
       ],
       "explanation": "三个词的声母和元音基本相同，主要靠声调区分。หมา 的 ห 不单独发音，但使声调按高辅音规则判断。",
       "examples": [
         {
           "th": "เพื่อนจะมาพรุ่งนี้",
-          "zh": "朋友明天来。"
+          "zh": "朋友明天来。",
+          "en": "My friend is coming tomorrow."
         },
         {
           "th": "ม้าตัวนี้วิ่งเร็ว",
-          "zh": "这匹马跑得快。"
+          "zh": "这匹马跑得快。",
+          "en": "This horse runs fast."
         },
         {
           "th": "หมาของผมชอบนอน",
-          "zh": "我的狗喜欢睡觉。"
+          "zh": "我的狗喜欢睡觉。",
+          "en": "My dog likes sleeping."
         }
       ],
       "quiz": {
@@ -58,23 +64,27 @@
         {
           "th": "ใกล้",
           "ipa": "klâj",
-          "zh": "近"
+          "zh": "近",
+          "en": "near; close"
         },
         {
           "th": "ไกล",
           "ipa": "klaj",
-          "zh": "远"
+          "zh": "远",
+          "en": "far; distant"
         }
       ],
       "explanation": "ใกล้ 是降调，ไกล 是中调。ไ 与 ใ 在这两词中都读 /aj/；主要读音区别在声调，意义相反。",
       "examples": [
         {
           "th": "บ้านผมอยู่ใกล้โรงเรียน",
-          "zh": "我家离学校近。"
+          "zh": "我家离学校近。",
+          "en": "My home is near the school."
         },
         {
           "th": "โรงพยาบาลอยู่ไกลจากที่นี่",
-          "zh": "医院离这里远。"
+          "zh": "医院离这里远。",
+          "en": "The hospital is far from here."
         }
       ],
       "quiz": {
@@ -95,32 +105,38 @@
         {
           "th": "ขาว",
           "ipa": "kʰǎːw",
-          "zh": "白"
+          "zh": "白",
+          "en": "white"
         },
         {
           "th": "ข้าว",
           "ipa": "kʰâːw",
-          "zh": "米；饭"
+          "zh": "米；饭",
+          "en": "rice; a meal"
         },
         {
           "th": "ข่าว",
           "ipa": "kʰàːw",
-          "zh": "消息；新闻"
+          "zh": "消息；新闻",
+          "en": "news; information"
         }
       ],
       "explanation": "三者都有长 /aː/ 和 /w/ 韵尾，分别是升调、降调、低调。书面调号不是声调名称的一对一标签。",
       "examples": [
         {
           "th": "เขาใส่เสื้อสีขาว",
-          "zh": "他穿白色衣服。"
+          "zh": "他穿白色衣服。",
+          "en": "He is wearing a white shirt."
         },
         {
           "th": "ผมกินข้าวแล้ว",
-          "zh": "我吃过饭了。"
+          "zh": "我吃过饭了。",
+          "en": "I have already eaten."
         },
         {
           "th": "วันนี้มีข่าวดี",
-          "zh": "今天有好消息。"
+          "zh": "今天有好消息。",
+          "en": "There is good news today."
         }
       ],
       "quiz": {
@@ -142,23 +158,27 @@
         {
           "th": "เสือ",
           "ipa": "sɯ̌a",
-          "zh": "虎"
+          "zh": "虎",
+          "en": "tiger"
         },
         {
           "th": "เสื้อ",
           "ipa": "sɯ̂a",
-          "zh": "衣服；上衣"
+          "zh": "衣服；上衣",
+          "en": "clothing; shirt"
         }
       ],
       "explanation": "เสือ 为升调，เสื้อ 为降调；复合元音都是 /ɯa/，不要读成圆唇的 /ua/。",
       "examples": [
         {
           "th": "เสืออยู่ในป่า",
-          "zh": "虎在森林里。"
+          "zh": "虎在森林里。",
+          "en": "The tiger is in the forest."
         },
         {
           "th": "เสื้อตัวนี้สีฟ้า",
-          "zh": "这件衣服是蓝色的。"
+          "zh": "这件衣服是蓝色的。",
+          "en": "This shirt is light blue."
         }
       ],
       "quiz": {
@@ -179,32 +199,38 @@
         {
           "th": "ปา",
           "ipa": "paː",
-          "zh": "扔；投"
+          "zh": "扔；投",
+          "en": "throw; toss"
         },
         {
           "th": "ป่า",
           "ipa": "pàː",
-          "zh": "森林"
+          "zh": "森林",
+          "en": "forest"
         },
         {
           "th": "ป้า",
           "ipa": "pâː",
-          "zh": "姑母或姨母（年长于父母）；对年长女性的称呼"
+          "zh": "姑母或姨母（年长于父母）；对年长女性的称呼",
+          "en": "aunt older than one’s parent; a respectful term for an older woman"
         }
       ],
       "explanation": "ป 是中辅音；这组三词分别是中、低、降调。亲属称谓 ป้า 的使用还涉及亲属辈分和年龄。",
       "examples": [
         {
           "th": "อย่าปาหิน",
-          "zh": "不要扔石头。"
+          "zh": "不要扔石头。",
+          "en": "Do not throw stones."
         },
         {
           "th": "เราเดินเข้าไปในป่า",
-          "zh": "我们走进森林。"
+          "zh": "我们走进森林。",
+          "en": "We walk into the forest."
         },
         {
           "th": "ป้าของผมทำอาหารอร่อย",
-          "zh": "我姑妈做饭很好吃。"
+          "zh": "我姑妈做饭很好吃。",
+          "en": "My aunt cooks delicious food."
         }
       ],
       "quiz": {
@@ -226,32 +252,38 @@
         {
           "th": "เขา",
           "ipa": "kʰǎw",
-          "zh": "他／她；山"
+          "zh": "他／她；山",
+          "en": "he; she; mountain"
         },
         {
           "th": "เข่า",
           "ipa": "kʰàw",
-          "zh": "膝盖"
+          "zh": "膝盖",
+          "en": "knee"
         },
         {
           "th": "เข้า",
           "ipa": "kʰâw",
-          "zh": "进入"
+          "zh": "进入",
+          "en": "enter; go in"
         }
       ],
       "explanation": "这组三词常与长元音的 ขาว／ข่าว／ข้าว 混淆。注意 /aw/ 与 /aːw/ 的长短，同时保留声调区别。",
       "examples": [
         {
           "th": "เขาเป็นเพื่อนของผม",
-          "zh": "他是我的朋友。"
+          "zh": "他是我的朋友。",
+          "en": "He is my friend."
         },
         {
           "th": "ผมเจ็บเข่า",
-          "zh": "我膝盖痛。"
+          "zh": "我膝盖痛。",
+          "en": "My knee hurts."
         },
         {
           "th": "เชิญเข้ามาครับ",
-          "zh": "请进来。"
+          "zh": "请进来。",
+          "en": "Please come in."
         }
       ],
       "quiz": {
@@ -273,23 +305,27 @@
         {
           "th": "ซื้อ",
           "ipa": "sɯ́ː",
-          "zh": "买"
+          "zh": "买",
+          "en": "buy"
         },
         {
           "th": "ชื่อ",
           "ipa": "tɕʰɯ̂ː",
-          "zh": "名字；名叫"
+          "zh": "名字；名叫",
+          "en": "name; be named"
         }
       ],
       "explanation": "ซื้อ 的声母是 /s/、高调；ชื่อ 的声母是送气塞擦音 /tɕʰ/、降调。两者长元音 /ɯː/ 相同。",
       "examples": [
         {
           "th": "ผมจะซื้อหนังสือ",
-          "zh": "我要买书。"
+          "zh": "我要买书。",
+          "en": "I am going to buy a book."
         },
         {
           "th": "คุณชื่ออะไรครับ",
-          "zh": "您叫什么名字？"
+          "zh": "您叫什么名字？",
+          "en": "What is your name?"
         }
       ],
       "quiz": {
@@ -310,27 +346,32 @@
         {
           "th": "คะ",
           "ipa": "kʰáʔ",
-          "zh": "女性礼貌语气词（常用于问句等）"
+          "zh": "女性礼貌语气词（常用于问句等）",
+          "en": "polite particle used by female speakers, often in questions"
         },
         {
           "th": "ค่ะ",
           "ipa": "kʰâʔ",
-          "zh": "女性礼貌语气词（常用于陈述、回应等）"
+          "zh": "女性礼貌语气词（常用于陈述、回应等）",
+          "en": "polite particle used by female speakers, often in statements or responses"
         }
       ],
       "explanation": "คะ 是高调，ค่ะ 是降调，不能只按汉语的问号机械选词。一般问句如 ไปไหนคะ；陈述、肯定回应如 ขอบคุณค่ะ。นะ 后用 คะ，合为 นะคะ。",
       "examples": [
         {
           "th": "ไปไหนคะ",
-          "zh": "您去哪儿？"
+          "zh": "您去哪儿？",
+          "en": "Where are you going?"
         },
         {
           "th": "ขอบคุณค่ะ",
-          "zh": "谢谢。"
+          "zh": "谢谢。",
+          "en": "Thank you."
         },
         {
           "th": "รอสักครู่นะคะ",
-          "zh": "请稍等一下。"
+          "zh": "请稍等一下。",
+          "en": "Please wait a moment."
         }
       ],
       "quiz": {
@@ -351,23 +392,27 @@
         {
           "th": "ไหม",
           "ipa": "mǎj",
-          "zh": "一般疑问语气词"
+          "zh": "一般疑问语气词",
+          "en": "yes–no question particle"
         },
         {
           "th": "ไม่",
           "ipa": "mâj",
-          "zh": "不；没"
+          "zh": "不；没",
+          "en": "not; no"
         }
       ],
       "explanation": "ไหม 常放句末构成一般疑问，标准孤立读音为升调，日常口语也常听到高调变体；ไม่ 通常放在被否定成分之前，是降调。",
       "examples": [
         {
           "th": "คุณชอบกาแฟไหม",
-          "zh": "你喜欢咖啡吗？"
+          "zh": "你喜欢咖啡吗？",
+          "en": "Do you like coffee?"
         },
         {
           "th": "ผมไม่ชอบกาแฟ",
-          "zh": "我不喜欢咖啡。"
+          "zh": "我不喜欢咖啡。",
+          "en": "I do not like coffee."
         }
       ],
       "quiz": {
@@ -388,23 +433,27 @@
         {
           "th": "บ้าน",
           "ipa": "bâːn",
-          "zh": "家；房子"
+          "zh": "家；房子",
+          "en": "home; house"
         },
         {
           "th": "บาน",
           "ipa": "baːn",
-          "zh": "开；绽放；扇（量词）"
+          "zh": "开；绽放；扇（量词）",
+          "en": "bloom; open; classifier for doors and windows"
         }
       ],
       "explanation": "บ้าน 是降调，บาน 是中调。บาน 也用作门窗等的量词；不要只记单一汉译。",
       "examples": [
         {
           "th": "บ้านของผมอยู่ที่คุนหมิง",
-          "zh": "我家在昆明。"
+          "zh": "我家在昆明。",
+          "en": "My home is in Kunming."
         },
         {
           "th": "ดอกไม้เริ่มบานแล้ว",
-          "zh": "花开始开了。"
+          "zh": "花开始开了。",
+          "en": "The flowers have started to bloom."
         }
       ],
       "quiz": {
@@ -425,23 +474,27 @@
         {
           "th": "สวย",
           "ipa": "sǔaj",
-          "zh": "漂亮"
+          "zh": "漂亮",
+          "en": "beautiful; pretty"
         },
         {
           "th": "ซวย",
           "ipa": "suaj",
-          "zh": "倒霉（口语）"
+          "zh": "倒霉（口语）",
+          "en": "unlucky (colloquial)"
         }
       ],
       "explanation": "ส 与 ซ 的声母同为 /s/，但类别不同；无调号的舒声音节分别产生升调与中调。ซวย 属口语。",
       "examples": [
         {
           "th": "วิวที่นี่สวยมาก",
-          "zh": "这里的风景很美。"
+          "zh": "这里的风景很美。",
+          "en": "The scenery here is very beautiful."
         },
         {
           "th": "วันนี้ซวยจริง ๆ",
-          "zh": "今天真倒霉。"
+          "zh": "今天真倒霉。",
+          "en": "I am really unlucky today."
         }
       ],
       "quiz": {
@@ -462,23 +515,27 @@
         {
           "th": "ขาย",
           "ipa": "kʰǎːj",
-          "zh": "卖"
+          "zh": "卖",
+          "en": "sell"
         },
         {
           "th": "คาย",
           "ipa": "kʰaːj",
-          "zh": "吐出"
+          "zh": "吐出",
+          "en": "spit out"
         }
       ],
       "explanation": "ข 与 ค 都读送气 /kʰ/；相同韵母下，高辅音产生升调，低辅音产生中调。",
       "examples": [
         {
           "th": "ร้านนี้ขายผลไม้",
-          "zh": "这家店卖水果。"
+          "zh": "这家店卖水果。",
+          "en": "This shop sells fruit."
         },
         {
           "th": "คายเมล็ดออกก่อนนะ",
-          "zh": "先把籽吐出来。"
+          "zh": "先把籽吐出来。",
+          "en": "Spit out the seeds first."
         }
       ],
       "quiz": {
@@ -499,23 +556,27 @@
         {
           "th": "ใช่",
           "ipa": "tɕʰâj",
-          "zh": "是；对"
+          "zh": "是；对",
+          "en": "yes; correct"
         },
         {
           "th": "ใช้",
           "ipa": "tɕʰáj",
-          "zh": "使用；花费"
+          "zh": "使用；花费",
+          "en": "use; spend"
         }
       ],
       "explanation": "ใช่ 是降调，ใช้ 是高调。ช 为低辅音，่ 对应降调、้ 对应高调。",
       "examples": [
         {
           "th": "ใช่ครับ นี่คือหนังสือของผม",
-          "zh": "对，这是我的书。"
+          "zh": "对，这是我的书。",
+          "en": "Yes, this is my book."
         },
         {
           "th": "ผมใช้โทรศัพท์อ่านข่าว",
-          "zh": "我用手机看新闻。"
+          "zh": "我用手机看新闻。",
+          "en": "I use my phone to read the news."
         }
       ],
       "quiz": {
@@ -536,23 +597,27 @@
         {
           "th": "ที่",
           "ipa": "tʰîː",
-          "zh": "地方；在；关系标记等"
+          "zh": "地方；在；关系标记等",
+          "en": "place; at; relative marker, among other uses"
         },
         {
           "th": "ที",
           "ipa": "tʰiː",
-          "zh": "次；一下"
+          "zh": "次；一下",
+          "en": "time; instance; a moment"
         }
       ],
       "explanation": "ที่ 是降调、功能很多，需在结构里学；ที 是中调，可表示次数或用于请求。不要把所有“在”都自动译成 ที่。",
       "examples": [
         {
           "th": "นี่คือที่นั่งของผม",
-          "zh": "这是我的座位。"
+          "zh": "这是我的座位。",
+          "en": "This is my seat."
         },
         {
           "th": "ช่วยดูให้ที",
-          "zh": "请帮忙看一下。"
+          "zh": "请帮忙看一下。",
+          "en": "Please take a look for me."
         }
       ],
       "quiz": {
@@ -573,23 +638,27 @@
         {
           "th": "ผัด",
           "ipa": "pʰàt̚",
-          "zh": "炒"
+          "zh": "炒",
+          "en": "stir-fry"
         },
         {
           "th": "ผัก",
           "ipa": "pʰàk̚",
-          "zh": "蔬菜"
+          "zh": "蔬菜",
+          "en": "vegetable"
         }
       ],
       "explanation": "两个词都为短元音低调，区别在 /t̚/ 与 /k̚/ 韵尾。塞音韵尾不需要爆破，也不要添加元音。",
       "examples": [
         {
           "th": "ผมชอบข้าวผัด",
-          "zh": "我喜欢炒饭。"
+          "zh": "我喜欢炒饭。",
+          "en": "I like fried rice."
         },
         {
           "th": "กินผักทุกวันดีต่อสุขภาพ",
-          "zh": "每天吃蔬菜有益健康。"
+          "zh": "每天吃蔬菜有益健康。",
+          "en": "Eating vegetables every day is good for your health."
         }
       ],
       "quiz": {
@@ -610,23 +679,27 @@
         {
           "th": "เจ็ด",
           "ipa": "tɕèt̚",
-          "zh": "七"
+          "zh": "七",
+          "en": "seven"
         },
         {
           "th": "เจ็บ",
           "ipa": "tɕèp̚",
-          "zh": "疼；受伤"
+          "zh": "疼；受伤",
+          "en": "hurt; be injured"
         }
       ],
       "explanation": "区别在 /t̚/ 与 /p̚/；前者舌尖闭塞，后者双唇闭合。声母、元音和低调相同。",
       "examples": [
         {
           "th": "ตอนนี้เจ็ดโมงแล้ว",
-          "zh": "现在七点了。"
+          "zh": "现在七点了。",
+          "en": "It is seven o’clock now."
         },
         {
           "th": "ผมเจ็บขา",
-          "zh": "我腿痛。"
+          "zh": "我腿痛。",
+          "en": "My leg hurts."
         }
       ],
       "quiz": {
@@ -647,23 +720,27 @@
         {
           "th": "รัก",
           "ipa": "rák̚",
-          "zh": "爱"
+          "zh": "爱",
+          "en": "love"
         },
         {
           "th": "ลัก",
           "ipa": "lák̚",
-          "zh": "偷（如 ลักขโมย）"
+          "zh": "偷（如 ลักขโมย）",
+          "en": "steal (as in ลักขโมย)"
         }
       ],
       "explanation": "标准读音区分 /r/ 与 /l/。口语中的 ร 弱化或变读不能作为初学时任意合并两词的理由。",
       "examples": [
         {
           "th": "ผมรักครอบครัวของผม",
-          "zh": "我爱我的家人。"
+          "zh": "我爱我的家人。",
+          "en": "I love my family."
         },
         {
           "th": "อย่าลักขโมยของคนอื่น",
-          "zh": "不要偷别人的东西。"
+          "zh": "不要偷别人的东西。",
+          "en": "Do not steal other people’s things."
         }
       ],
       "quiz": {
@@ -684,23 +761,27 @@
         {
           "th": "เรียน",
           "ipa": "rian",
-          "zh": "学习"
+          "zh": "学习",
+          "en": "study; learn"
         },
         {
           "th": "เลียน",
           "ipa": "lian",
-          "zh": "模仿"
+          "zh": "模仿",
+          "en": "imitate; copy"
         }
       ],
       "explanation": "主要区别是 /r/ 与 /l/；เลียน 常与 แบบ 组成 เลียนแบบ。",
       "examples": [
         {
           "th": "ผมเรียนภาษาไทยทุกวัน",
-          "zh": "我每天学泰语。"
+          "zh": "我每天学泰语。",
+          "en": "I study Thai every day."
         },
         {
           "th": "เด็กชอบเลียนแบบผู้ใหญ่",
-          "zh": "孩子喜欢模仿大人。"
+          "zh": "孩子喜欢模仿大人。",
+          "en": "Children like imitating adults."
         }
       ],
       "quiz": {
@@ -721,23 +802,27 @@
         {
           "th": "วัน",
           "ipa": "wan",
-          "zh": "天；日"
+          "zh": "天；日",
+          "en": "day"
         },
         {
           "th": "หวาน",
           "ipa": "wǎːn",
-          "zh": "甜"
+          "zh": "甜",
+          "en": "sweet"
         }
       ],
       "explanation": "วัน 为短 /a/、中调；หวาน 为长 /aː/、升调。หว 中的 ห 是引导字母，不额外读 /h/。",
       "examples": [
         {
           "th": "วันนี้เป็นวันจันทร์",
-          "zh": "今天是星期一。"
+          "zh": "今天是星期一。",
+          "en": "Today is Monday."
         },
         {
           "th": "ชาแก้วนี้หวานมาก",
-          "zh": "这杯茶很甜。"
+          "zh": "这杯茶很甜。",
+          "en": "This tea is very sweet."
         }
       ],
       "quiz": {
@@ -758,23 +843,27 @@
         {
           "th": "น้ำ",
           "ipa": "náːm",
-          "zh": "水"
+          "zh": "水",
+          "en": "water"
         },
         {
           "th": "นำ",
           "ipa": "nam",
-          "zh": "带领；引领"
+          "zh": "带领；引领",
+          "en": "lead; guide"
         }
       ],
       "explanation": "น้ำ 单独说时常读长元音高调；在部分复合词中会变短。นำ 为短元音中调。两词都写 ำ，说明不能只凭字形机械推算所有实际时长。",
       "examples": [
         {
           "th": "ขอน้ำหนึ่งแก้วครับ",
-          "zh": "请给我一杯水。"
+          "zh": "请给我一杯水。",
+          "en": "A glass of water, please."
         },
         {
           "th": "ครูนำเด็ก ๆ เข้าห้องเรียน",
-          "zh": "老师带孩子们进教室。"
+          "zh": "老师带孩子们进教室。",
+          "en": "The teacher leads the children into the classroom."
         }
       ],
       "quiz": {
@@ -795,23 +884,27 @@
         {
           "th": "อยู่",
           "ipa": "jùː",
-          "zh": "在；住；持续标记"
+          "zh": "在；住；持续标记",
+          "en": "be located; live; marker of an ongoing action or state"
         },
         {
           "th": "มี",
           "ipa": "miː",
-          "zh": "有；存在"
+          "zh": "有；存在",
+          "en": "have; there is; exist"
         }
       ],
       "explanation": "已知的人或物位于某处，常用“主体＋อยู่＋地点”；介绍某处存在什么，常用“地点＋มี＋事物”。มี 也表达领有。",
       "examples": [
         {
           "th": "แมวอยู่ในบ้าน",
-          "zh": "猫在房子里。"
+          "zh": "猫在房子里。",
+          "en": "The cat is in the house."
         },
         {
           "th": "ในบ้านมีแมวสองตัว",
-          "zh": "房子里有两只猫。"
+          "zh": "房子里有两只猫。",
+          "en": "There are two cats in the house."
         }
       ],
       "quiz": {
@@ -832,23 +925,27 @@
         {
           "th": "ไป",
           "ipa": "paj",
-          "zh": "去"
+          "zh": "去",
+          "en": "go"
         },
         {
           "th": "มา",
           "ipa": "maː",
-          "zh": "来"
+          "zh": "来",
+          "en": "come"
         }
       ],
       "explanation": "去来方向通常取决于说话者或叙事视点，而不仅是地图方位。许多动词后还可接 ไป、มา 表示方向。",
       "examples": [
         {
           "th": "ผมจะไปห้องสมุด",
-          "zh": "我要去图书馆。"
+          "zh": "我要去图书馆。",
+          "en": "I am going to the library."
         },
         {
           "th": "เพื่อนจะมาที่บ้านผม",
-          "zh": "朋友要来我家。"
+          "zh": "朋友要来我家。",
+          "en": "My friend is coming to my house."
         }
       ],
       "quiz": {
@@ -869,23 +966,27 @@
         {
           "th": "ฟัง",
           "ipa": "faŋ",
-          "zh": "听（有意识地听）"
+          "zh": "听（有意识地听）",
+          "en": "listen (pay attention to sound)"
         },
         {
           "th": "ได้ยิน",
           "ipa": "dâj.jin",
-          "zh": "听见"
+          "zh": "听见",
+          "en": "hear"
         }
       ],
       "explanation": "ฟัง 强调听的活动；ได้ยิน 强调声音进入感知。实际语境有重叠，不能逐个汉字机械对应。",
       "examples": [
         {
           "th": "ผมฟังเพลงตอนทำงาน",
-          "zh": "我工作时听音乐。"
+          "zh": "我工作时听音乐。",
+          "en": "I listen to music while I work."
         },
         {
           "th": "ผมได้ยินเสียงฝน",
-          "zh": "我听见雨声。"
+          "zh": "我听见雨声。",
+          "en": "I can hear the rain."
         }
       ],
       "quiz": {
@@ -906,23 +1007,27 @@
         {
           "th": "ดู",
           "ipa": "duː",
-          "zh": "看；观看"
+          "zh": "看；观看",
+          "en": "look at; watch"
         },
         {
           "th": "เห็น",
           "ipa": "hěn",
-          "zh": "看见；见到"
+          "zh": "看见；见到",
+          "en": "see; notice"
         }
       ],
       "explanation": "ดู 强调观看行为；เห็น 强调视觉感知结果。看电视通常用 ดูโทรทัศน์。",
       "examples": [
         {
           "th": "ผมดูหนังกับเพื่อน",
-          "zh": "我和朋友看电影。"
+          "zh": "我和朋友看电影。",
+          "en": "I watch a film with my friend."
         },
         {
           "th": "ผมเห็นเพื่อนที่ตลาด",
-          "zh": "我在市场看见了朋友。"
+          "zh": "我在市场看见了朋友。",
+          "en": "I saw my friend at the market."
         }
       ],
       "quiz": {
@@ -943,23 +1048,27 @@
         {
           "th": "รู้",
           "ipa": "rúː",
-          "zh": "知道"
+          "zh": "知道",
+          "en": "know"
         },
         {
           "th": "รู้จัก",
           "ipa": "rúː.tɕàk̚",
-          "zh": "认识；熟悉"
+          "zh": "认识；熟悉",
+          "en": "know; be acquainted with; be familiar with"
         }
       ],
       "explanation": "รู้ 常接事实、答案等；รู้จัก 常接人、地方或事物，表示有所认识或接触。对事物的熟悉程度仍要看上下文。",
       "examples": [
         {
           "th": "ผมรู้คำตอบแล้ว",
-          "zh": "我已经知道答案了。"
+          "zh": "我已经知道答案了。",
+          "en": "I know the answer now."
         },
         {
           "th": "คุณรู้จักครูคนนี้ไหม",
-          "zh": "你认识这位老师吗？"
+          "zh": "你认识这位老师吗？",
+          "en": "Do you know this teacher?"
         }
       ],
       "quiz": {
@@ -980,23 +1089,27 @@
         {
           "th": "เรียน",
           "ipa": "rian",
-          "zh": "学习"
+          "zh": "学习",
+          "en": "study; learn"
         },
         {
           "th": "สอน",
           "ipa": "sɔ̌ːn",
-          "zh": "教；教授"
+          "zh": "教；教授",
+          "en": "teach"
         }
       ],
       "explanation": "เรียน 从学习者角度描述活动；สอน 从教授者角度描述活动。可与相同学科名搭配，但角色不同。",
       "examples": [
         {
           "th": "นักเรียนเรียนภาษาไทย",
-          "zh": "学生学泰语。"
+          "zh": "学生学泰语。",
+          "en": "The students study Thai."
         },
         {
           "th": "ครูสอนภาษาไทย",
-          "zh": "老师教泰语。"
+          "zh": "老师教泰语。",
+          "en": "The teacher teaches Thai."
         }
       ],
       "quiz": {

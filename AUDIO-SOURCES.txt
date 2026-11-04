@@ -1,0 +1,47 @@
+泰语学习音频来源与生成记录
+生成日期：2026-11-04
+
+本目录的 female-*.mp3 / female-extra-*.mp3 是本项目离线生成的泰语合成女声，
+并非真人逐词录音，也不是从 Thai2English 下载或转录的音频。
+学生播放这些静态文件时无需访问外部 TTS 服务，也无需手机安装泰语语音包。
+
+模型：kunato/wayu-kokoro-thai-v1
+来源：https://huggingface.co/kunato/wayu-kokoro-thai-v1
+固定版本：abf63dc118365bea784fa881bdd1dce4b2cc1fd4
+模型卡：https://huggingface.co/kunato/wayu-kokoro-thai-v1/blob/abf63dc118365bea784fa881bdd1dce4b2cc1fd4/README.md
+上游模型卡声明许可证：Apache License 2.0。随附 APACHE-2.0.txt 为该许可证全文。
+上游说明模型源自 Kokoro-82M；本项目不在网站中分发模型权重或运行时。
+模型许可信息描述上游模型的授权，不声称这些音频获得其他词典网站的录音授权。
+
+音色：f_mid_clear，speaker id 4，length-aware voice pack。
+上游 roster 标注 female / middle-aged / moderate pitch / neutral；这是设计生成的合成音色。
+音色清单：https://huggingface.co/kunato/wayu-kokoro-thai-v1/blob/abf63dc118365bea784fa881bdd1dce4b2cc1fd4/data/seeds/roster.json
+
+发音文本：沿用本项目既有词库及教学内容。
+4053 个主词条优先采用原词库的首条词典 IPA，其他词条由 FastThaiG2P 转音素。
+其余 1058 项中，920 项直接使用上游生成并通过音系规则校验的 IPA 字典条目，
+138 项通过分词或规则回退；这些项目没有冒充已经人工核实的词典发音。
+原词库有多种发音时，输出元数据记录 hasAlternatePronunciations；不代表错误。
+原有 Wiktionary 来源和授权继续适用，详见网站词库来源页。
+FastThaiG2P：https://github.com/awslabs/FastThaiG2P
+使用版本：4e82a291b4cf2876326744c6580121e9986ad354；Apache License 2.0。
+音素转换遵循 Wayu 模型原训练前端 tltk 的表示：如 Wiktionary 的 tɕ/tɕʰ 转成 c/cʰ。
+转换没有丢弃任何未识别的音素；不支持的符号会中断生成。
+
+生成：CPU FP32，速度参数 0.9，固定随机种子 1234；本地 ONNX Runtime 1.28.0。
+使用早于 Linux 1DS telemetry 引入版本的运行时，初始化前设置 ORT_DISABLE_TELEMETRY=1。
+合成推理只读取本地模型与公开词条，不调用远程语音服务。
+模型文件校验摘要另见 MODEL-HASHES.json。
+
+交付：24 kHz、单声道、64 kbps 恒定码率 MP3，每包最多 50 个词条。
+每段保留起止静音，并额外设置 0.60 秒隔离静音；audio-manifest.json 给出精确分段时间。
+所有最终音频包都经过完整解码、采样长度、非空波形和静音隔离检查。
+
+质量说明：这是合成语音。进行了全库自动检查及 20 词对照语音识别筛查，
+不是泰语母语者逐词审听。语音识别对单词、声调与同音字存在自身误差，
+该筛查不能换算成发音准确率。最终配置对照字符错误 25/83；
+同一程序处理词库中 20 段既有真人录音的字符错误为 14/83。
+曾测试而未选用的 Som、Vachana、MMS 音频不属于本次最终交付。
+
+Thai2English 的公开页面没有提供本任务可核实的批量再分发许可，因此没有复制其录音。
+本次交付未使用任何仅限非商业使用的模型。

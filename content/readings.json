@@ -10,35 +10,43 @@
     "sentences": [
       {
         "th": "ผมตื่นตอนหกโมงเช้า",
-        "zh": "我早上六点起床。"
+        "zh": "我早上六点起床。",
+        "en": "I get up at six in the morning."
       },
       {
         "th": "ผมดื่มน้ำหนึ่งแก้ว",
-        "zh": "我喝一杯水。"
+        "zh": "我喝一杯水。",
+        "en": "I drink a glass of water."
       },
       {
         "th": "จากนั้นผมล้างหน้าและแปรงฟัน",
-        "zh": "然后我洗脸、刷牙。"
+        "zh": "然后我洗脸、刷牙。",
+        "en": "Then I wash my face and brush my teeth."
       },
       {
         "th": "วันนี้ผมกินข้าวต้มเป็นอาหารเช้า",
-        "zh": "今天我早饭吃粥。"
+        "zh": "今天我早饭吃粥。",
+        "en": "Today I have rice porridge for breakfast."
       },
       {
         "th": "ผมออกจากบ้านตอนเจ็ดโมงครึ่ง",
-        "zh": "我七点半离开家。"
+        "zh": "我七点半离开家。",
+        "en": "I leave home at half past seven."
       },
       {
         "th": "ผมไปทำงานด้วยรถประจำทาง",
-        "zh": "我坐公共汽车去上班。"
+        "zh": "我坐公共汽车去上班。",
+        "en": "I take the bus to work."
       },
       {
         "th": "ระหว่างทางผมฟังภาษาไทย",
-        "zh": "路上我听泰语。"
+        "zh": "路上我听泰语。",
+        "en": "I listen to Thai on the way."
       },
       {
         "th": "ผมอยากฝึกทุกวัน วันละนิด",
-        "zh": "我想每天都练一点。"
+        "zh": "我想每天都练一点。",
+        "en": "I want to practise every day, a little at a time."
       }
     ],
     "notes": [
@@ -67,35 +75,43 @@
     "sentences": [
       {
         "th": "วันนี้คุณมีเรียนกี่โมงครับ",
-        "zh": "你今天几点有课？"
+        "zh": "你今天几点有课？",
+        "en": "What time do you have class today?"
       },
       {
         "th": "ฉันมีเรียนตอนเก้าโมงค่ะ",
-        "zh": "我九点有课。"
+        "zh": "我九点有课。",
+        "en": "I have class at nine."
       },
       {
         "th": "ห้องเรียนอยู่ตึกไหนครับ",
-        "zh": "教室在哪栋楼？"
+        "zh": "教室在哪栋楼？",
+        "en": "Which building is the classroom in?"
       },
       {
         "th": "อยู่ตึกข้างห้องสมุดค่ะ",
-        "zh": "在图书馆旁边那栋楼。"
+        "zh": "在图书馆旁边那栋楼。",
+        "en": "It is in the building next to the library."
       },
       {
         "th": "ตอนนี้ยังมีเวลาอีกครึ่งชั่วโมง",
-        "zh": "现在还有半个小时。"
+        "zh": "现在还有半个小时。",
+        "en": "We still have half an hour."
       },
       {
         "th": "เราไปนั่งรอที่โรงอาหารกันไหม",
-        "zh": "我们去食堂坐着等，好吗？"
+        "zh": "我们去食堂坐着等，好吗？",
+        "en": "Shall we go and sit in the cafeteria while we wait?"
       },
       {
         "th": "ได้ค่ะ ฉันยังไม่ได้กินข้าวเช้าเลย",
-        "zh": "好呀，我还没吃早饭呢。"
+        "zh": "好呀，我还没吃早饭呢。",
+        "en": "Sure. I have not had breakfast yet."
       },
       {
         "th": "งั้นเราไปด้วยกันครับ",
-        "zh": "那我们一起去吧。"
+        "zh": "那我们一起去吧。",
+        "en": "Then let us go together."
       }
     ],
     "notes": [
@@ -124,35 +140,43 @@
     "sentences": [
       {
         "th": "ขอโทษครับ สถานีรถไฟไปทางไหนครับ",
-        "zh": "打扰一下，火车站往哪边走？"
+        "zh": "打扰一下，火车站往哪边走？",
+        "en": "Excuse me, which way is the railway station?"
       },
       {
         "th": "เดินตรงไป แล้วเลี้ยวซ้ายที่สี่แยกค่ะ",
-        "zh": "一直走，然后在十字路口左转。"
+        "zh": "一直走，然后在十字路口左转。",
+        "en": "Walk straight ahead, then turn left at the crossroads."
       },
       {
         "th": "สถานีอยู่ไกลไหมครับ",
-        "zh": "车站远吗？"
+        "zh": "车站远吗？",
+        "en": "Is the station far away?"
       },
       {
         "th": "ไม่ไกลค่ะ เดินประมาณสิบนาที",
-        "zh": "不远，走路大约十分钟。"
+        "zh": "不远，走路大约十分钟。",
+        "en": "No, it is about a ten-minute walk."
       },
       {
         "th": "ระหว่างทางมีร้านสะดวกซื้อไหมครับ",
-        "zh": "路上有便利店吗？"
+        "zh": "路上有便利店吗？",
+        "en": "Is there a convenience store on the way?"
       },
       {
         "th": "มีค่ะ อยู่ตรงข้ามธนาคาร",
-        "zh": "有，在银行对面。"
+        "zh": "有，在银行对面。",
+        "en": "Yes, it is opposite the bank."
       },
       {
         "th": "ขอบคุณมากครับ",
-        "zh": "非常感谢。"
+        "zh": "非常感谢。",
+        "en": "Thank you very much."
       },
       {
         "th": "ไม่เป็นไรค่ะ เดินทางดี ๆ นะคะ",
-        "zh": "不客气，路上顺利。"
+        "zh": "不客气，路上顺利。",
+        "en": "You are welcome. Have a safe journey."
       }
     ],
     "notes": [
@@ -181,35 +205,43 @@
     "sentences": [
       {
         "th": "สวัสดีค่ะ รับอะไรดีคะ",
-        "zh": "您好，想喝点什么？"
+        "zh": "您好，想喝点什么？",
+        "en": "Hello. What would you like?"
       },
       {
         "th": "ขอกาแฟเย็นหนึ่งแก้วครับ",
-        "zh": "请给我一杯冰咖啡。"
+        "zh": "请给我一杯冰咖啡。",
+        "en": "One iced coffee, please."
       },
       {
         "th": "หวานปกติหรือหวานน้อยคะ",
-        "zh": "正常甜度还是少糖？"
+        "zh": "正常甜度还是少糖？",
+        "en": "Would you like the regular sweetness or less sugar?"
       },
       {
         "th": "หวานน้อยครับ แล้วก็ขอน้ำเปล่าด้วย",
-        "zh": "少糖，再要一份饮用水。"
+        "zh": "少糖，再要一份饮用水。",
+        "en": "Less sugar, please. And some plain water too."
       },
       {
         "th": "ทานที่ร้านหรือกลับบ้านคะ",
-        "zh": "在店里喝还是带走？"
+        "zh": "在店里喝还是带走？",
+        "en": "For here or to take away?"
       },
       {
         "th": "ทานที่ร้านครับ ผมจะนั่งตรงหน้าต่าง",
-        "zh": "在店里喝，我坐窗边。"
+        "zh": "在店里喝，我坐窗边。",
+        "en": "For here. I will sit by the window."
       },
       {
         "th": "เชิญนั่งก่อนค่ะ เดี๋ยวเอาไปให้",
-        "zh": "请先坐，我一会儿给您送过去。"
+        "zh": "请先坐，我一会儿给您送过去。",
+        "en": "Please take a seat. I will bring it over shortly."
       },
       {
         "th": "ขอบคุณครับ วันนี้ผมมีเวลานั่งอ่านหนังสือ",
-        "zh": "谢谢，今天我有时间坐下来读书。"
+        "zh": "谢谢，今天我有时间坐下来读书。",
+        "en": "Thank you. Today I have time to sit and read."
       }
     ],
     "notes": [
@@ -238,35 +270,43 @@
     "sentences": [
       {
         "th": "มะม่วงกิโลละเท่าไรครับ",
-        "zh": "芒果每公斤多少钱？"
+        "zh": "芒果每公斤多少钱？",
+        "en": "How much are the mangoes per kilogram?"
       },
       {
         "th": "กิโลละหกสิบบาทค่ะ",
-        "zh": "每公斤六十泰铢。"
+        "zh": "每公斤六十泰铢。",
+        "en": "Sixty baht per kilogram."
       },
       {
         "th": "ขอสองกิโลครับ เลือกลูกที่ไม่สุกมากได้ไหม",
-        "zh": "请给我两公斤，可以挑不太熟的吗？"
+        "zh": "请给我两公斤，可以挑不太熟的吗？",
+        "en": "Two kilograms, please. Could you choose some that are not too ripe?"
       },
       {
         "th": "ได้ค่ะ จะเอาไปกินวันนี้หรือพรุ่งนี้คะ",
-        "zh": "可以，您打算今天吃还是明天吃？"
+        "zh": "可以，您打算今天吃还是明天吃？",
+        "en": "Certainly. Will you eat them today or tomorrow?"
       },
       {
         "th": "พรุ่งนี้ครับ ผมจะเอาไปฝากเพื่อน",
-        "zh": "明天，我要带去送朋友。"
+        "zh": "明天，我要带去送朋友。",
+        "en": "Tomorrow. I am taking them as a gift for a friend."
       },
       {
         "th": "งั้นเอาถุงนี้นะคะ รวมร้อยยี่สิบบาท",
-        "zh": "那就这袋吧，总共一百二十泰铢。"
+        "zh": "那就这袋吧，总共一百二十泰铢。",
+        "en": "Then take this bag. That comes to one hundred and twenty baht."
       },
       {
         "th": "นี่ครับ ผมจ่ายเป็นเงินสด",
-        "zh": "给您，我付现金。"
+        "zh": "给您，我付现金。",
+        "en": "Here you are. I will pay in cash."
       },
       {
         "th": "ขอบคุณค่ะ แล้วมาอุดหนุนใหม่นะคะ",
-        "zh": "谢谢，欢迎下次再来光顾。"
+        "zh": "谢谢，欢迎下次再来光顾。",
+        "en": "Thank you. Please come again."
       }
     ],
     "notes": [
@@ -295,35 +335,43 @@
     "sentences": [
       {
         "th": "เสาร์นี้ผมจะไปเที่ยวเมืองเล็ก ๆ กับเพื่อน",
-        "zh": "这个星期六，我要和朋友去一个小城旅行。"
+        "zh": "这个星期六，我要和朋友去一个小城旅行。",
+        "en": "This Saturday I am going to visit a small town with a friend."
       },
       {
         "th": "เราไม่อยากรีบ จึงออกเดินทางแต่เช้า",
-        "zh": "我们不想赶时间，所以一大早就出发。"
+        "zh": "我们不想赶时间，所以一大早就出发。",
+        "en": "We do not want to rush, so we are setting off early in the morning."
       },
       {
         "th": "เพื่อนเป็นคนขับรถ ส่วนผมดูแผนที่",
-        "zh": "朋友开车，我看地图。"
+        "zh": "朋友开车，我看地图。",
+        "en": "My friend will drive, while I look at the map."
       },
       {
         "th": "ก่อนถึงเมือง เราแวะกินข้าวที่ร้านข้างทาง",
-        "zh": "到小城之前，我们顺路在路边的小店吃饭。"
+        "zh": "到小城之前，我们顺路在路边的小店吃饭。",
+        "en": "Before reaching the town, we will stop for a meal at a roadside restaurant."
       },
       {
         "th": "ตอนบ่ายเราจะเดินเล่นและถ่ายรูป",
-        "zh": "下午我们要散步、拍照。"
+        "zh": "下午我们要散步、拍照。",
+        "en": "In the afternoon we will walk around and take photos."
       },
       {
         "th": "ถ้าฝนตก เราจะเข้าไปนั่งในร้านกาแฟ",
-        "zh": "如果下雨，我们就到咖啡馆坐坐。"
+        "zh": "如果下雨，我们就到咖啡馆坐坐。",
+        "en": "If it rains, we will go and sit in a café."
       },
       {
         "th": "เราไม่ได้วางแผนทุกอย่างไว้ล่วงหน้า",
-        "zh": "我们没有提前安排好所有事情。"
+        "zh": "我们没有提前安排好所有事情。",
+        "en": "We have not planned everything in advance."
       },
       {
         "th": "บางครั้งการค่อย ๆ เดินก็น่าสนุกกว่าการรีบไปให้ถึง",
-        "zh": "有时候，慢慢走比急着赶到目的地更有趣。"
+        "zh": "有时候，慢慢走比急着赶到目的地更有趣。",
+        "en": "Sometimes taking your time along the way is more enjoyable than rushing to arrive."
       }
     ],
     "notes": [
@@ -352,35 +400,43 @@
     "sentences": [
       {
         "th": "พรุ่งนี้เรานัดกันกี่โมงนะครับ",
-        "zh": "我们明天约的是几点来着？"
+        "zh": "我们明天约的是几点来着？",
+        "en": "What time did we agree to meet tomorrow again?"
       },
       {
         "th": "เดิมนัดไว้บ่ายสองค่ะ",
-        "zh": "原来约的是下午两点。"
+        "zh": "原来约的是下午两点。",
+        "en": "We originally agreed on two in the afternoon."
       },
       {
         "th": "ผมขอเลื่อนเป็นบ่ายสามได้ไหมครับ",
-        "zh": "可以改到下午三点吗？"
+        "zh": "可以改到下午三点吗？",
+        "en": "Could we move it to three in the afternoon?"
       },
       {
         "th": "ได้ค่ะ แต่ฉันต้องกลับก่อนห้าโมงเย็น",
-        "zh": "可以，但我必须在下午五点之前回去。"
+        "zh": "可以，但我必须在下午五点之前回去。",
+        "en": "Yes, but I need to go back before five."
       },
       {
         "th": "งั้นเจอกันที่ห้องสมุดเหมือนเดิมนะครับ",
-        "zh": "那还是在图书馆见吧。"
+        "zh": "那还是在图书馆见吧。",
+        "en": "Then let us meet at the library as planned."
       },
       {
         "th": "ค่ะ ฉันจะไปถึงก่อนเวลาสักสิบนาที",
-        "zh": "好的，我会提前大约十分钟到。"
+        "zh": "好的，我会提前大约十分钟到。",
+        "en": "All right. I will arrive about ten minutes early."
       },
       {
         "th": "ถ้าผมไปสาย ผมจะส่งข้อความบอก",
-        "zh": "如果我迟到，会发消息告诉你。"
+        "zh": "如果我迟到，会发消息告诉你。",
+        "en": "If I am running late, I will send you a message."
       },
       {
         "th": "ได้ค่ะ แล้วเจอกันพรุ่งนี้",
-        "zh": "好，那明天见。"
+        "zh": "好，那明天见。",
+        "en": "All right. See you tomorrow."
       }
     ],
     "notes": [
@@ -409,35 +465,43 @@
     "sentences": [
       {
         "th": "วันนี้เราต้องเตรียมข้อมูลสำหรับการประชุม",
-        "zh": "今天我们需要准备会议资料。"
+        "zh": "今天我们需要准备会议资料。",
+        "en": "Today we need to prepare information for the meeting."
       },
       {
         "th": "ผมจะตรวจตัวเลข ส่วนคุณช่วยตรวจข้อความได้ไหม",
-        "zh": "我检查数字，你能帮忙检查文字吗？"
+        "zh": "我检查数字，你能帮忙检查文字吗？",
+        "en": "I will check the figures. Could you help check the text?"
       },
       {
         "th": "ได้ค่ะ ฉันจะดูว่ามีส่วนไหนอ่านไม่เข้าใจบ้าง",
-        "zh": "可以，我看看哪些地方读起来不清楚。"
+        "zh": "可以，我看看哪些地方读起来不清楚。",
+        "en": "Certainly. I will see whether any parts are difficult to understand."
       },
       {
         "th": "ถ้าพบข้อผิดพลาด ช่วยทำเครื่องหมายไว้ด้วยนะครับ",
-        "zh": "如果发现错误，请顺便标记出来。"
+        "zh": "如果发现错误，请顺便标记出来。",
+        "en": "If you find any errors, please mark them."
       },
       {
         "th": "เราควรส่งเอกสารให้ทุกคนก่อนประชุม",
-        "zh": "我们应该在会议前把文件发给大家。"
+        "zh": "我们应该在会议前把文件发给大家。",
+        "en": "We should send the documents to everyone before the meeting."
       },
       {
         "th": "จะได้มีเวลาอ่านและเตรียมคำถาม",
-        "zh": "这样大家就有时间阅读并准备问题。"
+        "zh": "这样大家就有时间阅读并准备问题。",
+        "en": "That way, they will have time to read them and prepare questions."
       },
       {
         "th": "หลังจากตรวจเสร็จ เรามาดูด้วยกันอีกครั้ง",
-        "zh": "检查完以后，我们再一起看一遍。"
+        "zh": "检查完以后，我们再一起看一遍。",
+        "en": "After we have finished checking, let us look through them together once more."
       },
       {
         "th": "งานจะง่ายขึ้นถ้าเราแบ่งหน้าที่ให้ชัดเจน",
-        "zh": "如果我们明确分工，工作会容易一些。"
+        "zh": "如果我们明确分工，工作会容易一些。",
+        "en": "The work will be easier if we divide the responsibilities clearly."
       }
     ],
     "notes": [
@@ -466,35 +530,43 @@
     "sentences": [
       {
         "th": "ผมเริ่มเรียนภาษาไทยเพราะอยากคุยกับเพื่อนชาวไทย",
-        "zh": "我开始学习泰语，是因为想和泰国朋友聊天。"
+        "zh": "我开始学习泰语，是因为想和泰国朋友聊天。",
+        "en": "I started learning Thai because I wanted to talk with my Thai friends."
       },
       {
         "th": "ตอนแรกผมจำตัวอักษรได้ไม่กี่ตัว",
-        "zh": "起初我只记得几个字母。"
+        "zh": "起初我只记得几个字母。",
+        "en": "At first, I could remember only a few letters."
       },
       {
         "th": "เวลาอ่าน ผมต้องเปิดพจนานุกรมบ่อย ๆ",
-        "zh": "读东西时，我经常得查词典。"
+        "zh": "读东西时，我经常得查词典。",
+        "en": "When I read, I often had to look things up in a dictionary."
       },
       {
         "th": "ตอนนี้ผมพยายามฝึกฟังและอ่านทุกวัน",
-        "zh": "现在我努力每天练习听和读。"
+        "zh": "现在我努力每天练习听和读。",
+        "en": "Now I try to practise listening and reading every day."
       },
       {
         "th": "ถ้าเจอคำใหม่ ผมจะจดไว้พร้อมตัวอย่างประโยค",
-        "zh": "遇到新词，我就把它连同例句记下来。"
+        "zh": "遇到新词，我就把它连同例句记下来。",
+        "en": "When I come across a new word, I write it down with an example sentence."
       },
       {
         "th": "ผมไม่อยากจำแค่คำแปล เพราะอยากรู้ว่าใช้คำอย่างไร",
-        "zh": "我不想只记译义，因为我想知道词怎么用。"
+        "zh": "我不想只记译义，因为我想知道词怎么用。",
+        "en": "I do not want to memorize only translations, because I want to know how words are used."
       },
       {
         "th": "บางวันเหนื่อยมาก ผมก็อ่านเพียงสองสามประโยค",
-        "zh": "有些天很累，我就只读两三句话。"
+        "zh": "有些天很累，我就只读两三句话。",
+        "en": "On days when I am very tired, I read just two or three sentences."
       },
       {
         "th": "แม้จะเรียนช้า แต่ผมดีใจที่ยังเรียนต่อได้",
-        "zh": "虽然学得慢，但我很高兴自己还能继续学下去。"
+        "zh": "虽然学得慢，但我很高兴自己还能继续学下去。",
+        "en": "Although I learn slowly, I am glad that I can keep going."
       }
     ],
     "notes": [
@@ -523,35 +595,43 @@
     "sentences": [
       {
         "th": "คุนหมิงเป็นเมืองหนึ่งในมณฑลยูนนานของจีน",
-        "zh": "昆明是中国云南省的一座城市。"
+        "zh": "昆明是中国云南省的一座城市。",
+        "en": "Kunming is a city in Yunnan Province, China."
       },
       {
         "th": "เพื่อนชาวไทยของผมอยากมาเที่ยวที่นี่",
-        "zh": "我的泰国朋友想来这里旅行。"
+        "zh": "我的泰国朋友想来这里旅行。",
+        "en": "My Thai friend wants to visit here."
       },
       {
         "th": "เขาถามว่ามีอะไรน่าสนใจนอกจากสถานที่ท่องเที่ยวที่มีชื่อเสียง",
-        "zh": "他问，除了知名景点，还有什么有意思的东西。"
+        "zh": "他问，除了知名景点，还有什么有意思的东西。",
+        "en": "He asked what else was interesting besides the famous tourist attractions."
       },
       {
         "th": "ผมบอกว่าอยากพาเขาไปเดินตลาดและลองอาหารท้องถิ่น",
-        "zh": "我说，想带他逛市场、尝尝地方美食。"
+        "zh": "我说，想带他逛市场、尝尝地方美食。",
+        "en": "I told him that I wanted to take him around the markets and try the local food."
       },
       {
         "th": "เราอาจแวะร้านน้ำชาเพื่อคุยกับคนในพื้นที่",
-        "zh": "我们也许会顺路去茶馆，和当地人聊聊天。"
+        "zh": "我们也许会顺路去茶馆，和当地人聊聊天。",
+        "en": "We might stop at a teahouse to talk with local people."
       },
       {
         "th": "สำหรับผม เรื่องเล่าของคนธรรมดาช่วยให้เข้าใจเมืองได้มากขึ้น",
-        "zh": "对我来说，普通人的故事有助于进一步理解一座城市。"
+        "zh": "对我来说，普通人的故事有助于进一步理解一座城市。",
+        "en": "For me, ordinary people’s stories help me understand a city better."
       },
       {
         "th": "แต่ผมก็ต้องถามก่อนว่าพวกเขาสะดวกคุยกับเราหรือไม่",
-        "zh": "不过，我也需要先问问对方是否方便和我们交谈。"
+        "zh": "不过，我也需要先问问对方是否方便和我们交谈。",
+        "en": "But I also need to ask first whether they are available to talk with us."
       },
       {
         "th": "การเดินทางจึงเป็นทั้งการดูสิ่งใหม่และการเรียนรู้ที่จะฟังผู้อื่น",
-        "zh": "所以，旅行既是观看新事物，也是学习倾听他人。"
+        "zh": "所以，旅行既是观看新事物，也是学习倾听他人。",
+        "en": "Travelling is therefore both seeing new things and learning to listen to others."
       }
     ],
     "notes": [
@@ -580,35 +660,43 @@
     "sentences": [
       {
         "th": "สวัสดีครับ ผมมาหาคุณนิด",
-        "zh": "您好，我来找妮德。"
+        "zh": "您好，我来找妮德。",
+        "en": "Hello. I am here to see Nid."
       },
       {
         "th": "เชิญเข้ามาก่อนค่ะ นิดอยู่ในครัว",
-        "zh": "请先进来，妮德在厨房。"
+        "zh": "请先进来，妮德在厨房。",
+        "en": "Please come in. Nid is in the kitchen."
       },
       {
         "th": "ขอบคุณครับ ผมเอาผลไม้มาฝาก",
-        "zh": "谢谢，我带了些水果来。"
+        "zh": "谢谢，我带了些水果来。",
+        "en": "Thank you. I brought some fruit for you."
       },
       {
         "th": "ไม่ต้องลำบากเลยค่ะ นั่งก่อนนะคะ",
-        "zh": "您太客气了，请先坐。"
+        "zh": "您太客气了，请先坐。",
+        "en": "You did not need to go to any trouble. Please have a seat."
       },
       {
         "th": "บ้านนี้มีแมวด้วยหรือครับ",
-        "zh": "家里还养了猫呀？"
+        "zh": "家里还养了猫呀？",
+        "en": "Do you have a cat here too?"
       },
       {
         "th": "มีค่ะ มันชอบนอนตรงหน้าต่าง",
-        "zh": "是的，它喜欢睡在窗边。"
+        "zh": "是的，它喜欢睡在窗边。",
+        "en": "Yes. It likes sleeping by the window."
       },
       {
         "th": "น่ารักมากครับ ผมขอถ่ายรูปได้ไหม",
-        "zh": "真可爱，我可以拍照吗？"
+        "zh": "真可爱，我可以拍照吗？",
+        "en": "It is very cute. May I take a photo?"
       },
       {
         "th": "ได้ค่ะ แต่ถ้ามันหลับอยู่ อย่าปลุกมันนะคะ",
-        "zh": "可以，不过它要是在睡觉，就别叫醒它。"
+        "zh": "可以，不过它要是在睡觉，就别叫醒它。",
+        "en": "Yes, but if it is asleep, please do not wake it."
       }
     ],
     "notes": [
@@ -637,35 +725,43 @@
     "sentences": [
       {
         "th": "เมื่อวานผมยืมหนังสือเกี่ยวกับชีวิตในชุมชนจากห้องสมุด",
-        "zh": "昨天，我从图书馆借了一本关于社区生活的书。"
+        "zh": "昨天，我从图书馆借了一本关于社区生活的书。",
+        "en": "Yesterday I borrowed a book about community life from the library."
       },
       {
         "th": "ผู้เขียนไม่ได้เล่าเฉพาะเหตุการณ์สำคัญ แต่ยังบันทึกเรื่องเล็ก ๆ ในชีวิตประจำวัน",
-        "zh": "作者不只讲重要事件，也记录日常生活中的小事。"
+        "zh": "作者不只讲重要事件，也记录日常生活中的小事。",
+        "en": "The author did not describe only important events, but also recorded small details of everyday life."
       },
       {
         "th": "ตอนแรกผมคิดว่าบทสนทนาเหล่านี้คงไม่สำคัญนัก",
-        "zh": "起初，我觉得这些对话大概不那么重要。"
+        "zh": "起初，我觉得这些对话大概不那么重要。",
+        "en": "At first, I thought these conversations probably were not very important."
       },
       {
         "th": "พออ่านต่อ ผมจึงเห็นว่าคำพูดสั้น ๆ อาจแสดงความสัมพันธ์ระหว่างคนได้",
-        "zh": "继续读下去，我才发现简短的话语也可能表现人与人之间的关系。"
+        "zh": "继续读下去，我才发现简短的话语也可能表现人与人之间的关系。",
+        "en": "As I read on, I realized that even a few words could reveal relationships between people."
       },
       {
         "th": "บางประโยคดูเหมือนคำถาม แต่จริง ๆ แล้วเป็นการชวนให้กินข้าวด้วยกัน",
-        "zh": "有些句子看起来是疑问，实际上却是在邀请对方一起吃饭。"
+        "zh": "有些句子看起来是疑问，实际上却是在邀请对方一起吃饭。",
+        "en": "Some sentences look like questions, but are actually invitations to eat together."
       },
       {
         "th": "ผมจดตัวอย่างไว้ แล้วกลับมาอ่านอีกครั้งในตอนเย็น",
-        "zh": "我记下例子，晚上又读了一遍。"
+        "zh": "我记下例子，晚上又读了一遍。",
+        "en": "I wrote down some examples and came back to read them again in the evening."
       },
       {
         "th": "การอ่านครั้งที่สองทำให้ผมมีคำถามมากกว่าคำตอบ",
-        "zh": "第二次阅读让我有了更多问题，而不是更多答案。"
+        "zh": "第二次阅读让我有了更多问题，而不是更多答案。",
+        "en": "Reading it a second time left me with more questions than answers."
       },
       {
         "th": "ผมจึงอยากคุยกับเพื่อนว่าเขาเข้าใจประโยคเหล่านี้อย่างไร",
-        "zh": "因此，我想和朋友聊聊，看看他怎样理解这些句子。"
+        "zh": "因此，我想和朋友聊聊，看看他怎样理解这些句子。",
+        "en": "So I wanted to talk with my friend about how he understood these sentences."
       }
     ],
     "notes": [

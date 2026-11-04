@@ -1,10 +1,14 @@
-# Thai Atlas content licensing
+# Thai Lexicon content licensing
 
-- Application code and UI adapted from Word Atlas contributors, MIT; see LICENSE.txt.
-- Brand illustrations in brand/: Word Atlas contributors — CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ ; reused, some filenames renamed. Upstream https://github.com/designfuchen/word-atlas . Upstream sound assets retain their original provenance.
-- Thai lexical dataset: Thai learner word list, release v39, by ThaiReader, https://thaireader.app/words/downloads . Derived lexical text is distributed under CC BY-SA 4.0. Wiktionary-derived Chinese glosses and IPA retain their CC BY-SA/GFDL attribution. See DATA-SOURCES.txt and per-entry source links.
+- Application code and UI adapted from Word Atlas contributors, MIT; see LICENSE.
+- Brand illustrations in public/brand: Word Atlas contributors — CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ ; reused, some filenames renamed. Upstream https://github.com/designfuchen/word-atlas . Upstream sound assets retain their original provenance.
+- Thai lexical dataset: Thai learner word list, release v39, by ThaiReader, https://thaireader.app/words/downloads . Derived lexical text is distributed under CC BY-SA 4.0. Wiktionary-derived Chinese glosses and IPA retain their CC BY-SA/GFDL attribution. See public/DATA-SOURCES.txt and per-entry source links.
 - Public/atlas/audio recordings retain each individual Commons license, author and sourceURL in the word entry and data/source/audio-licenses.json.
-- New teaching content in content/ is AI-assisted; see its manifest.
-- Fraunces and Noto Sans Thai fonts: SIL Open Font License 1.1; see FONT_LICENSES.txt.
+- New teaching content in public/content is AI-assisted; see its manifest.
+- Sarabun, Fraunces and Noto Sans Thai fonts: SIL Open Font License 1.1.
 
 This product is created by the adaptation of LEXiTRON developed by NECTEC (http://www.nectec.or.th/).
+
+Bilingual edition, 2026-11-04: Chinese translations, sense-aligned editorial corrections, bilingual lesson annotations and Wiktionary etymology summaries are adaptations shared under CC BY-SA 4.0. Original source meanings and English etymologies are retained. Chinese is machine assisted and not certified by native teachers.
+
+New synthetic voice files have their own provenance and licensing in public/AUDIO-SOURCES.txt. Do not apply the lexical or code license automatically to third-party recordings or model artifacts.

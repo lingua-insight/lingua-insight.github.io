@@ -1,4 +1,8 @@
-# Thai Atlas 数据包（2026-10-27）
+# 泰语词序数据来源与沿革
+
+当前版本（2026-11-04）：5,111 个词条、7,535 个义项和15,944 条例句均已配简体中文与英文；3,557 个词条增加词源说明，内置合成女声覆盖全库。下列“原始快照”保留初版来源记录，不代表新版覆盖；新版改编说明见文末及 AUDIO-SOURCES.txt。
+
+## 原始快照（2026-10-27）
 
 本数据包供完整网站集成；已下载原始公开文件，保留原始哈希，并生成浏览器可读取的 JSON。词库数据的派生版本按 CC BY-SA 4.0 提供；程序代码可独立选择许可证。
 
@@ -54,3 +58,12 @@ ThaiReader 要求保留的上游归属：
 5. IPA 可能有历史、连读、词缀形态等多种来源读法。保留数组及来源，而不是保证每个都是当前独立词标准读法。
 6. 音频仅 91 个词有源链接，对应 90 个独立文件；90 文件的作者与许可已通过 Commons API 核验并记录于 audio-licenses.json。20 文件已缓存，其余下载触发 HTTP 429 后停止、未重试。浏览器 TTS 与开放录音须明确区分。
 7. 所有例句来自开放来源，不是教材原文。若要与《基础泰语》等教材逐课对应，需要使用者提供有权使用的课文、词表与录音。
+
+
+Bilingual and etymology edition (2026-11-04)
+-----------------------------------------
+The 5,111 original word IDs remain unchanged. All 7,535 senses now have aligned simplified-Chinese translations, all 15,944 English example translations have Chinese counterparts, and quiz options display both languages. Chinese was generated with an offline OPUS-MT EN-ZH model, converted with OpenCC, and edited sense-by-sense with AI assistance. This is not native-speaker certification. Per-sense overrides and review metadata are retained in source/data/editorial.
+
+Additional etymologies: English Wiktionary via https://kaikki.org/dictionary/Thai/ ; each paragraph links to its precise Wiktionary headword. 3,557 headwords, 3,906 etymology paragraphs, 100 expanded teaching explanations. Borrowing, inheritance, compounds, cognacy and uncertainty are kept distinct. Chinese summaries are adaptations under CC BY-SA 4.0; original English paragraphs are retained with attribution.
+
+Voice and typography: see AUDIO-SOURCES.txt and FONT_LICENSES.txt. All fonts are served from the same origin. The main looped typeface is Sarabun; the smaller loopless comparison is Noto Sans Thai.

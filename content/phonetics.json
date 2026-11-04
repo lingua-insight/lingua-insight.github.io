@@ -24,7 +24,8 @@
       "initial": "k",
       "final": "k̚",
       "zh": "鸡",
-      "obsolete": false
+      "obsolete": false,
+      "en": "chicken"
     },
     {
       "id": "c02",
@@ -36,7 +37,8 @@
       "initial": "kʰ",
       "final": "k̚",
       "zh": "蛋",
-      "obsolete": false
+      "obsolete": false,
+      "en": "egg"
     },
     {
       "id": "c03",
@@ -49,7 +51,8 @@
       "final": "—",
       "zh": "瓶子（旧字母）",
       "obsolete": true,
-      "note": "仍列在传统44辅音表中，现代普通拼写已不用；先以识别为主。"
+      "note": "仍列在传统44辅音表中，现代普通拼写已不用；先以识别为主。",
+      "en": "bottle (obsolete letter)"
     },
     {
       "id": "c04",
@@ -61,7 +64,8 @@
       "initial": "kʰ",
       "final": "k̚",
       "zh": "水牛",
-      "obsolete": false
+      "obsolete": false,
+      "en": "water buffalo"
     },
     {
       "id": "c05",
@@ -74,7 +78,8 @@
       "final": "—",
       "zh": "人（旧字母）",
       "obsolete": true,
-      "note": "仍列在传统44辅音表中，现代普通拼写已不用；先以识别为主。"
+      "note": "仍列在传统44辅音表中，现代普通拼写已不用；先以识别为主。",
+      "en": "person (obsolete letter)"
     },
     {
       "id": "c06",
@@ -86,7 +91,8 @@
       "initial": "kʰ",
       "final": "k̚",
       "zh": "钟",
-      "obsolete": false
+      "obsolete": false,
+      "en": "bell"
     },
     {
       "id": "c07",
@@ -98,7 +104,8 @@
       "initial": "ŋ",
       "final": "ŋ",
       "zh": "蛇",
-      "obsolete": false
+      "obsolete": false,
+      "en": "snake"
     },
     {
       "id": "c08",
@@ -110,7 +117,8 @@
       "initial": "tɕ",
       "final": "t̚",
       "zh": "盘子",
-      "obsolete": false
+      "obsolete": false,
+      "en": "plate"
     },
     {
       "id": "c09",
@@ -122,7 +130,8 @@
       "initial": "tɕʰ",
       "final": "—",
       "zh": "小钹",
-      "obsolete": false
+      "obsolete": false,
+      "en": "small cymbals"
     },
     {
       "id": "c10",
@@ -134,7 +143,8 @@
       "initial": "tɕʰ",
       "final": "t̚",
       "zh": "象",
-      "obsolete": false
+      "obsolete": false,
+      "en": "elephant"
     },
     {
       "id": "c11",
@@ -146,7 +156,8 @@
       "initial": "s",
       "final": "t̚",
       "zh": "链条",
-      "obsolete": false
+      "obsolete": false,
+      "en": "chain"
     },
     {
       "id": "c12",
@@ -158,7 +169,8 @@
       "initial": "tɕʰ",
       "final": "—",
       "zh": "树",
-      "obsolete": false
+      "obsolete": false,
+      "en": "tree"
     },
     {
       "id": "c13",
@@ -170,7 +182,8 @@
       "initial": "j",
       "final": "n",
       "zh": "女子",
-      "obsolete": false
+      "obsolete": false,
+      "en": "woman"
     },
     {
       "id": "c14",
@@ -182,7 +195,8 @@
       "initial": "d",
       "final": "t̚",
       "zh": "传统尖顶冠",
-      "obsolete": false
+      "obsolete": false,
+      "en": "traditional pointed crown"
     },
     {
       "id": "c15",
@@ -194,7 +208,8 @@
       "initial": "t",
       "final": "t̚",
       "zh": "赶牲畜用的刺棒",
-      "obsolete": false
+      "obsolete": false,
+      "en": "goad for driving livestock"
     },
     {
       "id": "c16",
@@ -206,7 +221,8 @@
       "initial": "tʰ",
       "final": "t̚",
       "zh": "基座",
-      "obsolete": false
+      "obsolete": false,
+      "en": "base; pedestal"
     },
     {
       "id": "c17",
@@ -219,7 +235,8 @@
       "final": "t̚",
       "zh": "蒙托（《拉玛坚》人物）",
       "obsolete": false,
-      "note": "常见初始读音为 /tʰ/，部分词读 /d/，须查词典，不能按字母机械套读。"
+      "note": "常见初始读音为 /tʰ/，部分词读 /d/，须查词典，不能按字母机械套读。",
+      "en": "Montho (a character in the Ramakien)"
     },
     {
       "id": "c18",
@@ -231,7 +248,8 @@
       "initial": "tʰ",
       "final": "t̚",
       "zh": "老人",
-      "obsolete": false
+      "obsolete": false,
+      "en": "elderly person"
     },
     {
       "id": "c19",
@@ -243,7 +261,8 @@
       "initial": "n",
       "final": "n",
       "zh": "沙弥",
-      "obsolete": false
+      "obsolete": false,
+      "en": "novice monk"
     },
     {
       "id": "c20",
@@ -255,7 +274,8 @@
       "initial": "d",
       "final": "t̚",
       "zh": "儿童",
-      "obsolete": false
+      "obsolete": false,
+      "en": "child"
     },
     {
       "id": "c21",
@@ -267,7 +287,8 @@
       "initial": "t",
       "final": "t̚",
       "zh": "龟",
-      "obsolete": false
+      "obsolete": false,
+      "en": "turtle"
     },
     {
       "id": "c22",
@@ -279,7 +300,8 @@
       "initial": "tʰ",
       "final": "t̚",
       "zh": "袋子",
-      "obsolete": false
+      "obsolete": false,
+      "en": "bag"
     },
     {
       "id": "c23",
@@ -291,7 +313,8 @@
       "initial": "tʰ",
       "final": "t̚",
       "zh": "士兵",
-      "obsolete": false
+      "obsolete": false,
+      "en": "soldier"
     },
     {
       "id": "c24",
@@ -303,7 +326,8 @@
       "initial": "tʰ",
       "final": "t̚",
       "zh": "旗",
-      "obsolete": false
+      "obsolete": false,
+      "en": "flag"
     },
     {
       "id": "c25",
@@ -315,7 +339,8 @@
       "initial": "n",
       "final": "n",
       "zh": "老鼠",
-      "obsolete": false
+      "obsolete": false,
+      "en": "mouse; rat"
     },
     {
       "id": "c26",
@@ -327,7 +352,8 @@
       "initial": "b",
       "final": "p̚",
       "zh": "树叶",
-      "obsolete": false
+      "obsolete": false,
+      "en": "leaf"
     },
     {
       "id": "c27",
@@ -339,7 +365,8 @@
       "initial": "p",
       "final": "p̚",
       "zh": "鱼",
-      "obsolete": false
+      "obsolete": false,
+      "en": "fish"
     },
     {
       "id": "c28",
@@ -351,7 +378,8 @@
       "initial": "pʰ",
       "final": "—",
       "zh": "蜜蜂",
-      "obsolete": false
+      "obsolete": false,
+      "en": "bee"
     },
     {
       "id": "c29",
@@ -363,7 +391,8 @@
       "initial": "f",
       "final": "—",
       "zh": "盖子",
-      "obsolete": false
+      "obsolete": false,
+      "en": "lid"
     },
     {
       "id": "c30",
@@ -375,7 +404,8 @@
       "initial": "pʰ",
       "final": "p̚",
       "zh": "高脚托盘",
-      "obsolete": false
+      "obsolete": false,
+      "en": "pedestal tray"
     },
     {
       "id": "c31",
@@ -387,7 +417,8 @@
       "initial": "f",
       "final": "p̚",
       "zh": "牙齿",
-      "obsolete": false
+      "obsolete": false,
+      "en": "tooth"
     },
     {
       "id": "c32",
@@ -399,7 +430,8 @@
       "initial": "pʰ",
       "final": "p̚",
       "zh": "帆船",
-      "obsolete": false
+      "obsolete": false,
+      "en": "sailing ship"
     },
     {
       "id": "c33",
@@ -411,7 +443,8 @@
       "initial": "m",
       "final": "m",
       "zh": "马",
-      "obsolete": false
+      "obsolete": false,
+      "en": "horse"
     },
     {
       "id": "c34",
@@ -424,7 +457,8 @@
       "final": "j",
       "zh": "夜叉；巨人",
       "obsolete": false,
-      "note": "还可参与元音或复合韵母的拼写；此处列其辅音功能。"
+      "note": "还可参与元音或复合韵母的拼写；此处列其辅音功能。",
+      "en": "yaksha; giant"
     },
     {
       "id": "c35",
@@ -436,7 +470,8 @@
       "initial": "r",
       "final": "n",
       "zh": "船",
-      "obsolete": false
+      "obsolete": false,
+      "en": "boat"
     },
     {
       "id": "c36",
@@ -448,7 +483,8 @@
       "initial": "l",
       "final": "n",
       "zh": "猴",
-      "obsolete": false
+      "obsolete": false,
+      "en": "monkey"
     },
     {
       "id": "c37",
@@ -461,7 +497,8 @@
       "final": "w",
       "zh": "戒指",
       "obsolete": false,
-      "note": "还可参与元音或复合韵母的拼写；此处列其辅音功能。"
+      "note": "还可参与元音或复合韵母的拼写；此处列其辅音功能。",
+      "en": "ring"
     },
     {
       "id": "c38",
@@ -473,7 +510,8 @@
       "initial": "s",
       "final": "t̚",
       "zh": "亭子",
-      "obsolete": false
+      "obsolete": false,
+      "en": "pavilion"
     },
     {
       "id": "c39",
@@ -485,7 +523,8 @@
       "initial": "s",
       "final": "t̚",
       "zh": "隐士",
-      "obsolete": false
+      "obsolete": false,
+      "en": "hermit"
     },
     {
       "id": "c40",
@@ -497,7 +536,8 @@
       "initial": "s",
       "final": "t̚",
       "zh": "虎",
-      "obsolete": false
+      "obsolete": false,
+      "en": "tiger"
     },
     {
       "id": "c41",
@@ -510,7 +550,8 @@
       "final": "—",
       "zh": "箱子",
       "obsolete": false,
-      "note": "作 ห นำ 时不单独发 /h/，而影响后面低单辅音音节的声调。"
+      "note": "作 ห นำ 时不单独发 /h/，而影响后面低单辅音音节的声调。",
+      "en": "chest; box"
     },
     {
       "id": "c42",
@@ -522,7 +563,8 @@
       "initial": "l",
       "final": "n",
       "zh": "一种传统风筝",
-      "obsolete": false
+      "obsolete": false,
+      "en": "a traditional Thai kite"
     },
     {
       "id": "c43",
@@ -535,7 +577,8 @@
       "final": "—",
       "zh": "盆",
       "obsolete": false,
-      "note": "常作元音的承载字母；也参与元音拼写。อย่า、อยู่、อย่าง、อยาก 的 อ 不单独发音。"
+      "note": "常作元音的承载字母；也参与元音拼写。อย่า、อยู่、อย่าง、อยาก 的 อ 不单独发音。",
+      "en": "basin"
     },
     {
       "id": "c44",
@@ -547,7 +590,8 @@
       "initial": "h",
       "final": "—",
       "zh": "猫头鹰",
-      "obsolete": false
+      "obsolete": false,
+      "en": "owl"
     }
   ],
   "vowels": [
@@ -559,7 +603,8 @@
       "example": "กะ",
       "exampleIPA": "kàʔ",
       "zh": "估量；估计",
-      "note": "有韵尾时常改写为 -ั-，如 กัน。"
+      "note": "有韵尾时常改写为 -ั-，如 กัน。",
+      "en": "estimate; assess"
     },
     {
       "id": "a-long",
@@ -569,7 +614,8 @@
       "example": "กา",
       "exampleIPA": "kaː",
       "zh": "乌鸦",
-      "note": "与短 /a/ 区别在时长。"
+      "note": "与短 /a/ 区别在时长。",
+      "en": "crow"
     },
     {
       "id": "i-short",
@@ -579,7 +625,8 @@
       "example": "กิน",
       "exampleIPA": "kin",
       "zh": "吃",
-      "note": "上方元音；韵尾 น 使该音节为舒声。"
+      "note": "上方元音；韵尾 น 使该音节为舒声。",
+      "en": "eat"
     },
     {
       "id": "i-long",
@@ -589,7 +636,8 @@
       "example": "ดี",
       "exampleIPA": "diː",
       "zh": "好",
-      "note": "不要把长短区别只理解成音量。"
+      "note": "不要把长短区别只理解成音量。",
+      "en": "good"
     },
     {
       "id": "ue-short",
@@ -599,7 +647,8 @@
       "example": "นึก",
       "exampleIPA": "nɯ́k̚",
       "zh": "想起",
-      "note": "高后不圆唇元音；嘴唇不撮圆。"
+      "note": "高后不圆唇元音；嘴唇不撮圆。",
+      "en": "recall; think of"
     },
     {
       "id": "ue-long",
@@ -609,7 +658,8 @@
       "example": "มือ",
       "exampleIPA": "mɯː",
       "zh": "手",
-      "note": "开音节常写 -ือ；有韵尾时如 คืน。"
+      "note": "开音节常写 -ือ；有韵尾时如 คืน。",
+      "en": "hand"
     },
     {
       "id": "u-short",
@@ -619,7 +669,8 @@
       "example": "ขุด",
       "exampleIPA": "kʰùt̚",
       "zh": "挖",
-      "note": "下方元音。"
+      "note": "下方元音。",
+      "en": "dig"
     },
     {
       "id": "u-long",
@@ -629,7 +680,8 @@
       "example": "ดู",
       "exampleIPA": "duː",
       "zh": "看",
-      "note": "注意与短 /u/ 对比。"
+      "note": "注意与短 /u/ 对比。",
+      "en": "look at; watch"
     },
     {
       "id": "e-short",
@@ -639,7 +691,8 @@
       "example": "เด็ก",
       "exampleIPA": "dèk̚",
       "zh": "儿童",
-      "note": "有韵尾时常写 เ-็-，并非所有词都显式标短。"
+      "note": "有韵尾时常写 เ-็-，并非所有词都显式标短。",
+      "en": "child"
     },
     {
       "id": "e-long",
@@ -649,7 +702,8 @@
       "example": "เท",
       "exampleIPA": "tʰeː",
       "zh": "倒；倾倒",
-      "note": "元音符号写在辅音前，发音仍在辅音之后。"
+      "note": "元音符号写在辅音前，发音仍在辅音之后。",
+      "en": "pour"
     },
     {
       "id": "ae-short",
@@ -659,7 +713,8 @@
       "example": "แพะ",
       "exampleIPA": "pʰɛ́ʔ",
       "zh": "山羊",
-      "note": "比 /e/ 开口更大；开音节短元音后有喉塞收尾。"
+      "note": "比 /e/ 开口更大；开音节短元音后有喉塞收尾。",
+      "en": "goat"
     },
     {
       "id": "ae-long",
@@ -669,7 +724,8 @@
       "example": "แพ",
       "exampleIPA": "pʰɛː",
       "zh": "筏",
-      "note": "口型保持稳定。"
+      "note": "口型保持稳定。",
+      "en": "raft"
     },
     {
       "id": "o-short",
@@ -679,7 +735,8 @@
       "example": "นก",
       "exampleIPA": "nók̚",
       "zh": "鸟",
-      "note": "闭音节的短 /o/ 常不写元音符号，如 นก。"
+      "note": "闭音节的短 /o/ 常不写元音符号，如 นก。",
+      "en": "bird"
     },
     {
       "id": "o-long",
@@ -689,7 +746,8 @@
       "example": "โต",
       "exampleIPA": "toː",
       "zh": "大；长大",
-      "note": "不要读成英语式滑动元音。"
+      "note": "不要读成英语式滑动元音。",
+      "en": "big; grow up"
     },
     {
       "id": "aw-short",
@@ -699,7 +757,8 @@
       "example": "เกาะ",
       "exampleIPA": "kɔ̀ʔ",
       "zh": "岛",
-      "note": "后、圆唇、开口较大的元音。"
+      "note": "后、圆唇、开口较大的元音。",
+      "en": "island"
     },
     {
       "id": "aw-long",
@@ -709,7 +768,8 @@
       "example": "รอ",
       "exampleIPA": "rɔː",
       "zh": "等待",
-      "note": "อ 在此属于元音拼写的一部分。"
+      "note": "อ 在此属于元音拼写的一部分。",
+      "en": "wait"
     },
     {
       "id": "oe-short",
@@ -719,7 +779,8 @@
       "example": "เยอะ",
       "exampleIPA": "jɤ́ʔ",
       "zh": "多",
-      "note": "中后不圆唇元音；开音节短音收喉。"
+      "note": "中后不圆唇元音；开音节短音收喉。",
+      "en": "many; much"
     },
     {
       "id": "oe-long",
@@ -729,7 +790,8 @@
       "example": "เธอ",
       "exampleIPA": "tʰɤː",
       "zh": "你；她",
-      "note": "有韵尾时常见 เ-ิ-，如 เดิน；另有特定拼写。"
+      "note": "有韵尾时常见 เ-ิ-，如 เดิน；另有特定拼写。",
+      "en": "you; she"
     },
     {
       "id": "ia-long",
@@ -739,7 +801,8 @@
       "example": "เสีย",
       "exampleIPA": "sǐa",
       "zh": "失去；坏了",
-      "note": "/i/ 向 /a/ 过渡；传统长复合元音。"
+      "note": "/i/ 向 /a/ 过渡；传统长复合元音。",
+      "en": "lose; be broken"
     },
     {
       "id": "uea-long",
@@ -749,7 +812,8 @@
       "example": "เรือ",
       "exampleIPA": "rɯa",
       "zh": "船",
-      "note": "从不圆唇的 /ɯ/ 向 /a/ 过渡。"
+      "note": "从不圆唇的 /ɯ/ 向 /a/ 过渡。",
+      "en": "boat"
     },
     {
       "id": "ua-long",
@@ -759,7 +823,8 @@
       "example": "ตัว",
       "exampleIPA": "tua",
       "zh": "身体；个（量词）",
-      "note": "有韵尾时常省 -ั，如 สวน。"
+      "note": "有韵尾时常省 -ั，如 สวน。",
+      "en": "body; classifier for animals and certain objects"
     },
     {
       "id": "ia-short",
@@ -769,7 +834,8 @@
       "example": "เกี๊ยะ",
       "exampleIPA": "kíaʔ",
       "zh": "木屐",
-      "note": "低频短复合形式；末尾喉塞。借词须结合词典。"
+      "note": "低频短复合形式；末尾喉塞。借词须结合词典。",
+      "en": "wooden clogs"
     },
     {
       "id": "uea-short",
@@ -779,7 +845,8 @@
       "example": "",
       "exampleIPA": "",
       "zh": "练读拼式",
-      "note": "很少用于日常词，不把练读拼式当作独立词汇。"
+      "note": "很少用于日常词，不把练读拼式当作独立词汇。",
+      "en": "pronunciation practice pattern"
     },
     {
       "id": "ua-short",
@@ -789,7 +856,8 @@
       "example": "ผัวะ",
       "exampleIPA": "pʰùaʔ",
       "zh": "拍击声",
-      "note": "常见于拟声词；短促并收喉。"
+      "note": "常见于拟声词；短促并收喉。",
+      "en": "sound of a smack or slap"
     },
     {
       "id": "am",
@@ -799,7 +867,8 @@
       "example": "จำ",
       "exampleIPA": "tɕam",
       "zh": "记住",
-      "note": "含 /m/ 韵尾，按舒声处理；个别词实际元音时长需另学。"
+      "note": "含 /m/ 韵尾，按舒声处理；个别词实际元音时长需另学。",
+      "en": "remember"
     },
     {
       "id": "ai-maimalai",
@@ -809,7 +878,8 @@
       "example": "ไป",
       "exampleIPA": "paj",
       "zh": "去",
-      "note": "含 /j/ 韵尾，按舒声处理。"
+      "note": "含 /j/ 韵尾，按舒声处理。",
+      "en": "go"
     },
     {
       "id": "ai-maimuan",
@@ -819,7 +889,8 @@
       "example": "ใจ",
       "exampleIPA": "tɕaj",
       "zh": "心",
-      "note": "通常与 ไ- 同音，拼写须随词记忆。"
+      "note": "通常与 ไ- 同音，拼写须随词记忆。",
+      "en": "heart"
     },
     {
       "id": "ao",
@@ -829,7 +900,8 @@
       "example": "เรา",
       "exampleIPA": "raw",
       "zh": "我们",
-      "note": "含 /w/ 韵尾，按舒声处理。"
+      "note": "含 /w/ 韵尾，按舒声处理。",
+      "en": "we; us"
     }
   ],
   "tones": [
@@ -841,7 +913,8 @@
       "example": "มา",
       "ipa": "maː",
       "meaning": "来",
-      "hint": "在自然音域中大致平稳；不必模仿汉语第一声的高音高。"
+      "hint": "在自然音域中大致平稳；不必模仿汉语第一声的高音高。",
+      "meaningEn": "come"
     },
     {
       "id": "low",
@@ -851,7 +924,8 @@
       "example": "ป่า",
       "ipa": "pàː",
       "meaning": "森林",
-      "hint": "音域较低；避免压嗓。"
+      "hint": "音域较低；避免压嗓。",
+      "meaningEn": "forest"
     },
     {
       "id": "falling",
@@ -861,7 +935,8 @@
       "example": "บ้าน",
       "ipa": "bâːn",
       "meaning": "家",
-      "hint": "由较高处下降，注意保持元音长度。"
+      "hint": "由较高处下降，注意保持元音长度。",
+      "meaningEn": "home; house"
     },
     {
       "id": "high",
@@ -871,7 +946,8 @@
       "example": "ม้า",
       "ipa": "máː",
       "meaning": "马",
-      "hint": "音域较高，现代口语常有上扬；不等同于汉语第二声。"
+      "hint": "音域较高，现代口语常有上扬；不等同于汉语第二声。",
+      "meaningEn": "horse"
     },
     {
       "id": "rising",
@@ -881,7 +957,8 @@
       "example": "หมา",
       "ipa": "mǎː",
       "meaning": "狗",
-      "hint": "低起再上升；实际曲线会受语速与语境影响。"
+      "hint": "低起再上升；实际曲线会受语速与语境影响。",
+      "meaningEn": "dog"
     }
   ],
   "syllables": [
@@ -972,7 +1049,8 @@
         "/n/ 韵尾使其成为舒声",
         "没有调号",
         "中辅音＋舒声＋无调号 → 中调"
-      ]
+      ],
+      "en": "eat"
     },
     {
       "word": "รัก",
@@ -983,7 +1061,8 @@
         "短 /a/ ＋ /k̚/ → 短元音促声",
         "没有调号",
         "低辅音＋短元音促声＋无调号 → 高调"
-      ]
+      ],
+      "en": "love"
     },
     {
       "word": "มาก",
@@ -994,7 +1073,8 @@
         "长 /aː/ ＋ /k̚/ → 长元音促声",
         "没有调号",
         "低辅音＋长元音促声＋无调号 → 降调"
-      ]
+      ],
+      "en": "many; much; very"
     },
     {
       "word": "ไข่",
@@ -1004,7 +1084,8 @@
         "ข 是高辅音",
         "有调号 ่（ไม้เอก）",
         "高辅音＋่ → 低调"
-      ]
+      ],
+      "en": "egg"
     },
     {
       "word": "หน้า",
@@ -1015,7 +1096,8 @@
         "使低单辅音 น 的音节按高辅音规则判断",
         "调号为 ้",
         "高辅音规则＋้ → 降调"
-      ]
+      ],
+      "en": "face; front"
     }
   ],
   "scopeNotes": [
